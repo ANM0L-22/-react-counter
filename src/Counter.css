@@ -1,0 +1,42 @@
+.labelcount{
+    height:100px;
+    width:300px;
+    /* border:5px solid black; */
+    font-size: 170px;
+    text-align: center;
+    /* padding-top:1px; */
+}
+.btnmain{
+    display:flex;
+    /* justify-content: space-between; */
+    flex-direction:row;
+    gap:75px;
+}
+.btn{
+    height:60px;
+    width:200px;
+    background:linear-gradient(to right,rgb(200, 245, 200),rgb(179, 247, 179),rgb(230, 230, 159),rgb(231, 231, 199)) ;
+    color:black;
+    font-size: 22px;
+    font-weight: bold;
+}
+.main{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:200px;
+    padding-top:100px;
+    height:500px;
+    width:1000px;
+    background:linear-gradient(to left,rgb(242, 239, 219),rgb(232, 194, 201),rgb(185, 159, 240),rgb(172, 242, 183));
+    position:sticky;
+    top:0px;
+    border-radius: 50px;
+    border:2px solid rgb(78, 84, 78);
+    box-shadow: 5px 8px 13px rgb(102, 101, 100) ;
+    margin-left:120px;
+}
+.btn:hover{
+    background: rgb(170, 141, 96);
+    border:dashed;
+}
